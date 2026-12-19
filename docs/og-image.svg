@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f2edff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="1030" cy="110" r="230" fill="#7c3aed" opacity=".12"/>
+  <circle cx="1070" cy="540" r="190" fill="#7c3aed" opacity=".08"/>
+  <text x="90" y="150" fill="#6d28d9" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="5">GEN AI · DATA · ANALYTICS</text>
+  <text x="90" y="300" fill="#1d1728" font-family="Arial,sans-serif" font-size="92" font-weight="800" letter-spacing="-5">Dharshan R</text>
+  <text x="90" y="385" fill="#665f73" font-family="Arial,sans-serif" font-size="42">Generative AI &amp; Data Fresher</text>
+  <rect x="90" y="455" width="420" height="58" rx="29" fill="#7c3aed"/>
+  <text x="135" y="493" fill="#fff" font-family="Arial,sans-serif" font-size="25" font-weight="700">FROM SENSOR TO INSIGHT</text>
+</svg>
